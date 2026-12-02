@@ -167,3 +167,9 @@ def consultarAluno(arquivo):
         print("Erro: Arquivo não encontrado!")
     except Exception as erro:
         print(f"Erro ao consultar o arquivo: {erro}")
+
+def linha(txt):
+    tan=len(txt)
+    print('='*tan)
+    print(txt)
+    print('='*tan)
