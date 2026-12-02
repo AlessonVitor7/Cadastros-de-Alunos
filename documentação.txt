@@ -1,1 +1,6 @@
-Matrícula: 1 | Nome: Goku | Ano: 2007
+Matrícula: 2 | Nome: naruto | Ano: 1999
+Matrícula: 1 | Nome: mario | Ano: 2015
+Matrícula: 3 | Nome: Maria | Ano: 2018
+Matrícula: 4 | Nome: Clara | Ano: 2010
+Matrícula: 5 | Nome: Ana | Ano: 1500
+Matrícula: 6 | Nome: Cecilia | Ano: 2014
